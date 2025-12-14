@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Titans / Oilers Franchise Leaders</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <link rel="stylesheet" href="styles.css" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+<header>
+  <h1>Tennessee Titans / Houston Oilers — Franchise Leaders</h1>
+</header>
+<main>
+  <select id="categorySelect">
+    <option value="passing">Passing Yards</option>
+    <option value="rushing">Rushing Yards</option>
+    <option value="receiving">Receiving Yards</option>
+    <option value="sacks">Sacks</option>
+    <option value="interceptions">Interceptions</option>
+</select>
+  <div id="tableContainer"></div>
+  <canvas id="leadersChart"></canvas>
+</main>
+<script src="app.js"></script>
+</body>
+</html>

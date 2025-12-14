@@ -1,0 +1,18 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 1rem;
+}
+header h1 {
+  font-size: 1.8rem;
+}
+select {
+  margin-bottom: 1rem;
+}
+table {
+  border-collapse: collapse;
+  width: 100%;
+}
+th, td {
+  border: 1px solid #ccc;
+  padding: 8px;
+}
